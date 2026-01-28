@@ -1,0 +1,88 @@
+{
+  "$schema": "./node_modules/json-server/schema.json",
+  "posts": [
+    {
+      "id": "1",
+      "title": "a title",
+      "views": "1000",
+      "isDeleted": false
+    },
+    {
+      "id": "2",
+      "title": "another title",
+      "views": 200,
+      "isDeleted": false
+    },
+    {
+      "id": "3",
+      "title": "another title",
+      "views": 300,
+      "isDeleted": false
+    },
+    {
+      "title": "chu tu",
+      "views": "999",
+      "id": "4",
+      "isDeleted": false
+    },
+    {
+      "title": "hgeheeh",
+      "views": "100",
+      "id": "5",
+      "isDeleted": false
+    },
+    {
+      "id": "7",
+      "title": "kem10",
+      "views": "90",
+      "isDeleted": false
+    },
+    {
+      "id": "8",
+      "title": "nghiep",
+      "views": "900",
+      "isDeleted": false
+    },
+    {
+      "id": "6",
+      "title": "h50",
+      "views": "999",
+      "isDeleted": false
+    }
+  ],
+  "comments": [
+    {
+      "id": "1",
+      "text": "demo",
+      "postId": "1",
+      "isDeleted": false
+    },
+    {
+      "id": "2",
+      "text": "another comment about post 1",
+      "postId": "1",
+      "isDeleted": false
+    },
+    {
+      "id": "3",
+      "postId": "5",
+      "text": "hihi hahah",
+      "isDeleted": true
+    },
+    {
+      "id": "4",
+      "postId": "8",
+      "text": "hi",
+      "isDeleted": false
+    },
+    {
+      "id": "5",
+      "postId": "",
+      "text": "hehe",
+      "isDeleted": false
+    }
+  ],
+  "profile": {
+    "name": "typicode"
+  }
+}

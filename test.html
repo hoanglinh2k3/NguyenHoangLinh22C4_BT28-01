@@ -1,0 +1,95 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Posts & Comments CRUD</title>
+<script src="main.js"></script>
+<style>
+body {
+    font-family: Arial, sans-serif;
+    margin: 30px;
+    background: #f4f6f8;
+}
+h2 {
+    margin-top: 40px;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+}
+th, td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: center;
+}
+th {
+    background: #2c3e50;
+    color: white;
+}
+.deleted {
+    text-decoration: line-through;
+    color: gray;
+}
+button {
+    margin: 2px;
+    padding: 4px 8px;
+}
+.form {
+    background: #fff;
+    padding: 15px;
+    margin-top: 15px;
+    border-radius: 6px;
+}
+input {
+    padding: 6px;
+    margin: 4px;
+}
+ul {
+    list-style: none;
+    padding: 0;
+}
+li {
+    background: #fff;
+    margin: 6px 0;
+    padding: 8px;
+    border-radius: 4px;
+}
+</style>
+</head>
+<body>
+
+<h2>Posts</h2>
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Title</th>
+<th>Views</th>
+<th>Actions</th>
+</tr>
+</thead>
+<tbody id="posts-body"></tbody>
+</table>
+
+<div class="form">
+<input id="post-id" placeholder="ID (blank = new)">
+<input id="post-title" placeholder="Title">
+<input id="post-views" placeholder="Views">
+<button onclick="savePost()">Save Post</button>
+</div>
+
+<h2>Comments</h2>
+<input type="hidden" id="comment-post-id">
+
+<ul id="comments-list"></ul>
+
+<div class="form">
+<input id="comment-id" placeholder="Comment ID (blank = new)">
+<input id="comment-text" placeholder="Comment text" style="width:300px">
+<button onclick="saveComment()">Save Comment</button>
+</div>
+
+</body>
+</html>
